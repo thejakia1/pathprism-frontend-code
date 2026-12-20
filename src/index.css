@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ink-50 text-ink-900 min-h-screen;
+    font-family: 'IBM Plex Sans Variable', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  code, pre, kbd, samp {
+    font-family: 'Geist Mono Variable', ui-monospace, 'SFMono-Regular', monospace;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center bg-primary-500 hover:bg-primary-600 active:bg-primary-700 text-ink-50 font-semibold py-2.5 px-6 rounded-lg transition-colors duration-150 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center border border-ink-300 hover:border-ink-500 text-ink-800 hover:text-ink-950 hover:bg-ink-100 font-semibold py-2.5 px-6 rounded-lg transition-colors duration-150 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .card {
+    @apply bg-ink-100 border border-ink-200 rounded-2xl p-6 transition-colors duration-150;
+  }
+
+  .card-hover {
+    @apply card hover:border-ink-300;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-ink-200 border border-ink-300 rounded-lg text-ink-900 placeholder-ink-500 focus:outline-none focus:ring-1 focus:ring-primary-500 focus:border-primary-500 transition-all;
+  }
+
+  .accent-text {
+    @apply text-primary-700;
+  }
+
+  .badge-accent {
+    @apply px-3 py-1 bg-primary-500/10 text-primary-700 border border-primary-500/30 rounded-full text-xs font-medium tracking-wide;
+  }
+
+  .badge-neutral {
+    @apply px-3 py-1 bg-ink-200 text-ink-800 border border-ink-300 rounded-full text-xs font-medium font-mono;
+  }
+
+  .section-label {
+    @apply text-xs font-semibold uppercase tracking-widest text-ink-500 font-mono;
+  }
+}
